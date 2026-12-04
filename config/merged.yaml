@@ -449,14 +449,12 @@ proxies:
   port: 19999
   server: 202.50.253.72
   type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: 节点-058
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.36
   type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: 节点-059
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -476,28 +474,24 @@ proxies:
   port: 19999
   server: 202.50.253.99
   type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: 节点-062
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.90
   type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: 节点-063
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.45
   type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: 节点-064
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.27
   type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: 节点-065
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -517,175 +511,151 @@ proxies:
   port: 5555
   server: 47.245.40.193
   type: ss
-- cipher: aes-128-gcm
+- cipher: aes-256-gcm
   name: 节点-068
-  password: shadowsocks
-  port: 443
-  server: 149.22.87.204
+  password: 3eOFeNssde7PYYMv
+  port: 80
+  server: 84.247.155.196
   type: ss
 - cipher: aes-128-gcm
   name: 节点-069
   password: shadowsocks
   port: 443
-  server: 149.22.87.240
+  server: 149.22.87.204
   type: ss
 - cipher: aes-128-gcm
   name: 节点-070
   password: shadowsocks
   port: 443
+  server: 149.22.87.240
+  type: ss
+- cipher: aes-128-gcm
+  name: 节点-071
+  password: shadowsocks
+  port: 443
   server: 149.22.87.241
   type: ss
 - cipher: aes-256-gcm
-  name: 节点-071
+  name: 节点-072
   password: qpowi_vip_tunnel_2026_secure
   port: 8388
   server: 211.233.33.228
   type: ss
+- cipher: xchacha20-ietf-poly1305
+  name: 节点-073
+  password: npjPVNklV0ria/kdt6A6g70+y3NsKifcFAFLSvSz2Mg=
+  port: 12947
+  server: dlc.deltapc.digital
+  type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 节点-072
+  name: 节点-074
   password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
   port: 51628
   server: 156.67.120.205
   type: ss
 - cipher: aes-256-gcm
-  name: 节点-073
+  name: 节点-075
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.241.19.36
   type: ss
 - cipher: aes-256-gcm
-  name: 节点-074
+  name: 节点-076
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.241.19.29
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 节点-075
+  name: 节点-077
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 8080
   server: 82.38.31.46
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 节点-076
+  name: 节点-078
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 443
   server: 82.38.31.162
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 节点-077
+  name: 节点-079
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.181
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 节点-078
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.216
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 节点-079
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.207
-  type: ss
-- cipher: chacha20-ietf-poly1305
   name: 节点-080
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.203
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 节点-081
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 193.29.139.198
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 节点-082
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.213
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 节点-083
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.178
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 节点-084
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 8080
-  server: 178.83.185.156
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 节点-085
   password: VVlAff77CnAU43Aoc5j15Y
   port: 5112
   server: 90.156.203.62
   type: ss
 - cipher: aes-256-gcm
-  name: 节点-086
+  name: 节点-081
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 138.199.55.243
   type: ss
 - cipher: aes-256-gcm
-  name: 节点-087
+  name: 节点-082
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.106.74
   type: ss
 - cipher: aes-256-gcm
-  name: 节点-088
+  name: 节点-083
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.74
   type: ss
 - cipher: aes-256-gcm
-  name: 节点-089
+  name: 节点-084
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.47
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 节点-090
+  name: 节点-085
   password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
   port: 42878
   server: 23.230.52.119
   type: ss
 - cipher: aes-256-gcm
-  name: 节点-091
+  name: 节点-086
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.150.152.38
   type: ss
 - cipher: aes-256-gcm
-  name: 节点-092
+  name: 节点-087
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 137.184.89.151
   type: ss
 - cipher: aes-256-gcm
-  name: 节点-093
+  name: 节点-088
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.128.66.32
   type: ss
+- cipher: aes-256-gcm
+  name: 节点-089
+  password: faBAoD54k87UJG7
+  port: 2375
+  server: 15.204.247.124
+  type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 节点-094
+  name: 节点-090
   password: aduB9HGxQHjA2SBMRjkHX6
   port: 443
   server: 102.37.156.224
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 节点-095
+  name: 节点-091
   password: Xsy8Ox4yOV3xLlpxtjzs3X
   port: 16233
   server: 102.133.165.160
   type: ss
-- name: 节点-096
+- name: 节点-092
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -697,7 +667,7 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: 节点-097
+- name: 节点-093
   network: ws
   password: '123456'
   port: 2096
@@ -713,7 +683,7 @@ proxies:
   - h2
   grpc-opts:
     grpc-service-name: trgrpc
-  name: 节点-098
+  name: 节点-094
   network: grpc
   password: gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB
   port: 8228
@@ -721,49 +691,21 @@ proxies:
   skip-cert-verify: true
   sni: msl-fl-100.marshonet.store
   type: trojan
-- name: 节点-099
+- name: 节点-095
   password: 5931134d1cde66bf83a54acdfebe7ab2
   port: 443
   server: 47.250.84.25
   type: trojan
 - cipher: aes-256-gcm
-  name: 节点-100
+  name: 节点-096
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.18
   type: ss
   udp: true
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: 节点-101
-  port: 36467
-  server: 65.109.184.160
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 4960b687-db9f-4a25-96dd-1ced88214c34
 - alterId: 0
   cipher: auto
-  name: 节点-102
-  network: ws
-  port: 443
-  server: maintained-therefore-publications-transport.trycloudflare.com
-  servername: maintained-therefore-publications-transport.trycloudflare.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-  ws-opts:
-    headers:
-      Host: maintained-therefore-publications-transport.trycloudflare.com
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-- alterId: 0
-  cipher: auto
-  name: 节点-103
+  name: 节点-097
   network: ws
   port: 44867
   server: 47.244.120.197
@@ -776,28 +718,35 @@ proxies:
     headers:
       Host: 47.244.120.197
     path: /arki
-- name: 节点-104
-  password: 40a8a71b-91d3-4b63-9907-5e12ad2259c1
-  port: 20034
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
 - alterId: 0
   cipher: auto
-  http-opts:
-    method: GET
-    path:
-    - /
-  name: 节点-105
-  network: http
-  port: 44441
-  server: 192.220.47.85
+  name: 节点-098
+  network: ws
+  port: 443
+  server: continent-urw-caribbean-respective.trycloudflare.com
+  servername: continent-urw-caribbean-respective.trycloudflare.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  ws-opts:
+    headers:
+      Host: continent-urw-caribbean-respective.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+- alterId: 0
+  cipher: auto
+  name: 节点-099
+  network: ws
+  port: 36703
+  server: 47.244.120.197
   skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: de4e0335-2a3b-4006-d746-c939fa85fdc3
+  udp: true
+  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
+  ws-opts:
+    path: /arki
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -901,12 +850,6 @@ proxy-groups:
   - 节点-097
   - 节点-098
   - 节点-099
-  - 节点-100
-  - 节点-101
-  - 节点-102
-  - 节点-103
-  - 节点-104
-  - 节点-105
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 80
@@ -1014,12 +957,6 @@ proxy-groups:
   - 节点-097
   - 节点-098
   - 节点-099
-  - 节点-100
-  - 节点-101
-  - 节点-102
-  - 节点-103
-  - 节点-104
-  - 节点-105
 - name: GLOBAL
   type: select
   proxies: *id001
