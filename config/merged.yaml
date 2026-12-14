@@ -301,27 +301,27 @@ proxies:
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: 节点-033
+  password: PY_FJeygHOGpr_8C-F1gjGLjGJYAiDoL
+  port: 154
+  server: uk.fusetea.ir
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 节点-034
   password: SWBJ2eOCrLJkAAA
   port: 443
   server: 136.176.66.193
   type: ss
 - cipher: aes-256-gcm
-  name: 节点-034
+  name: 节点-035
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.176.204.18
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 节点-035
+  name: 节点-036
   password: NcAXc0UZI6yQJE1p8QmOv8
   port: 8388
   server: 57.129.113.16
-  type: ss
-- cipher: aes-256-gcm
-  name: 节点-036
-  password: RexnBgU7EV5ADxG
-  port: 7001
-  server: 213.202.208.199
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: 节点-037
@@ -461,7 +461,6 @@ proxies:
   port: 19999
   server: 202.50.253.72
   type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: 节点-060
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -475,6 +474,7 @@ proxies:
   port: 19999
   server: 202.50.253.81
   type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: 节点-062
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -501,7 +501,6 @@ proxies:
   port: 19999
   server: 202.50.253.45
   type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: 节点-066
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -772,13 +771,13 @@ proxies:
   name: 节点-110
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 82.38.31.198
+  server: 82.38.31.186
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: 节点-111
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 82.38.31.186
+  server: 82.38.31.194
   type: ss
 - cipher: aes-256-gcm
   name: 节点-112
@@ -816,32 +815,26 @@ proxies:
   port: 19999
   server: 149.40.57.134
   type: ss
-- cipher: aes-256-gcm
-  name: 节点-118
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.91.107.188
-  type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 节点-119
+  name: 节点-118
   password: aduB9HGxQHjA2SBMRjkHX6
   port: 443
   server: 102.37.156.224
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 节点-120
+  name: 节点-119
   password: Xsy8Ox4yOV3xLlpxtjzs3X
   port: 16233
   server: 102.133.165.160
   type: ss
-- name: 节点-121
+- name: 节点-120
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27300
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: 节点-122
+- name: 节点-121
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -853,7 +846,7 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: 节点-123
+- name: 节点-122
   network: ws
   password: '123456'
   port: 2096
@@ -865,15 +858,18 @@ proxies:
     headers:
       Host: 321dfbc6.uir-9i6.pages.dev
     path: /
-- name: 节点-124
+- name: 节点-123
+  network: tcp
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
+  skip-cert-verify: true
   sni: hk.catxstar.com
   type: trojan
+  udp: true
 - alpn:
   - http/1.1
-  name: 节点-125
+  name: 节点-124
   network: ws
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 2053
@@ -885,75 +881,75 @@ proxies:
     headers:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
-- name: 节点-126
+- name: 节点-125
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27100
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: 节点-127
+- name: 节点-126
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27110
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: 节点-128
+- name: 节点-127
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27315
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: 节点-129
+- name: 节点-128
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27160
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: 节点-130
+- name: 节点-129
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27190
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: 节点-131
+- name: 节点-130
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27312
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: 节点-132
+- name: 节点-131
   password: 5931134d1cde66bf83a54acdfebe7ab2
   port: 443
   server: 47.250.84.25
   type: trojan
-- name: 节点-133
+- name: 节点-132
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27305
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: 节点-134
+- name: 节点-133
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27150
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: 节点-135
+- name: 节点-134
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27240
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: 节点-136
+- name: 节点-135
   network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -962,6 +958,14 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
+- name: 节点-136
+  network: tcp
+  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
+  port: 27200
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
 - alpn:
   - h2
   client-fingerprint: firefox
@@ -976,40 +980,22 @@ proxies:
   sni: fl.global-cdn.org
   type: trojan
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 节点-138
-  password: eCUs1n3b2Fh9b6WATvkNILLBzYbruQ_X
-  port: 154
-  server: uk.fusetea.ir
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 节点-139
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.18
-  type: ss
-  udp: true
-- alpn:
-  - ''
-  alterId: 0
+- alterId: 0
   cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: 节点-140
-  network: http
-  port: 52080
-  server: 172.245.106.236
+  name: 节点-138
+  network: ws
+  port: 443
+  server: 47.86.90.31
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
   skip-cert-verify: true
-  tls: false
+  tls: true
   type: vmess
   udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  ws-opts:
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+    path: /ws-vmess
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -1152,8 +1138,6 @@ proxy-groups:
   - 节点-136
   - 节点-137
   - 节点-138
-  - 节点-139
-  - 节点-140
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 80
@@ -1300,8 +1284,6 @@ proxy-groups:
   - 节点-136
   - 节点-137
   - 节点-138
-  - 节点-139
-  - 节点-140
 - name: GLOBAL
   type: select
   proxies: *id001
